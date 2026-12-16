@@ -1,0 +1,15 @@
+--- signature 1 ---
+Best regards,
+Amina Khan
+Operations Manager | Lakeside Dental Clinic
+amina.khan@lakeside-dental.example
++44 20 7946 0123
+
+--- signature 2 ---
+cheers, Tom
+Tom Becker – Head of Sales, Northwind Supplies Ltd
+tom@northwind-supplies.example
+
+--- signature 3 ---
+Sent from my phone. Call me on 0300 123 4567 if urgent.
+-- Raj (Blue Harbour Design)
